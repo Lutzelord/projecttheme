@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 55.37" preserveAspectRatio="none">
+  <defs>
+    <pattern id="scallops" width="102.857142857" height="55.37" patternUnits="userSpaceOnUse">
+      <path d="M0 0h102.857A51.4285 55.37 0 0 1 0 0Z" fill="#000"/>
+    </pattern>
+  </defs>
+  <rect width="1440" height="55.37" fill="url(#scallops)"/>
+</svg>

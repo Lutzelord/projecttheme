@@ -145,11 +145,58 @@ a.cta-button:focus-visible .button-arrow {
   border-width: 0.15rem;
 }
 
+.text-1col-pair {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 335px));
+  justify-content: space-between;
+  gap: 3rem;
+  width: calc(100% - 3rem);
+  max-width: 1030px;
+  margin-inline: auto;
+}
+
+.text-1col-pair > .section.text_1col {
+  min-width: 0;
+}
+
+.text-1col-pair > .section.text_1col > .container-lg {
+  width: 100%;
+  max-width: none;
+  padding-inline: 0;
+}
+
+.text-1col-pair .text-1col__row {
+  margin-inline: 0;
+}
+
+.text-1col-pair .text-1col__content {
+  width: 100%;
+  max-width: 335px;
+  padding-inline: 0;
+  margin-inline: 0 !important;
+}
+
 /*** Main Content ***/
 
 .section.main_content {
+  position: relative;
+  margin-bottom: 55.37px;
   background-color: var(--theme-color-tertiary);
   color: var(--theme-color-accent);
+}
+
+.section.main_content::after {
+  position: absolute;
+  z-index: 1;
+  top: 100%;
+  left: 0;
+  width: 100%;
+  height: 55.37px;
+  background-color: var(--theme-color-tertiary);
+  -webkit-mask: url("../images/main-content-scallops.svg") center / 100% 100% no-repeat;
+  mask: url("../images/main-content-scallops.svg") center / 100% 100% no-repeat;
+  content: "";
+  pointer-events: none;
 }
 
 .section.market_button {
@@ -298,4 +345,11 @@ a.cta-button:focus-visible .button-arrow {
 
 .projecttheme-image-slider .carousel-item img {
   object-fit: cover;
+}
+
+@media (max-width: 767.98px) {
+  .text-1col-pair {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 0;
+  }
 }

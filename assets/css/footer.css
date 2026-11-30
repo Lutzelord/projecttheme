@@ -2,28 +2,99 @@
  * Footer
  */
 footer {
+  display: block;
   background-color: var(--theme-color-accessibility);
-  display: flex;
-  color: #7096D1;
+  color: var(--theme-color-accent);
 }
 
 footer .footer-content {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 1fr) minmax(0, 1fr);
+  align-items: start;
+  gap: 4rem;
+  width: 100%;
+  max-width: 1440px;
+  min-height: 235px;
+  margin-inline: auto;
+  padding: 3rem;
+}
+
+.footer-brand {
   display: flex;
-  justify-content: space-between;
-  align-items: center;
-  padding: 4rem 0 4rem;
   flex-direction: column;
-  gap: 2rem;
+  justify-content: space-between;
+  align-self: stretch;
 }
 
-@media (min-width: 767px) {
-  footer .footer-content{
-    flex-direction: row;
-    padding: 4rem 0 6rem;
-    gap: 0;
+.footer-logo a {
+  color: inherit;
+  font-family: var(--theme-font-heading);
+  font-size: 1.25rem;
+}
+
+.footer-legal {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+}
+
+.footer-legal a {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
+}
+
+footer .footer-contact h2,
+footer .footer-information h2 {
+  margin: 0 0 1rem;
+  color: inherit;
+  font-family: var(--theme-font-body);
+  font-size: 0.875rem;
+  font-weight: 600;
+  line-height: 1.2;
+  text-transform: uppercase;
+}
+
+.footer-contact__details {
+  display: grid;
+  gap: 0.125rem;
+  margin: 0;
+  font-size: 0.75rem;
+  font-style: normal;
+  line-height: 1.25;
+}
+
+footer #menu-footer {
+  display: grid;
+  gap: 0.125rem;
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+footer #menu-footer li a {
+  color: inherit;
+  font-size: 0.75rem;
+  line-height: 1.25;
+  text-decoration: none;
+}
+
+footer #menu-footer li a:hover,
+footer #menu-footer li a:focus-visible {
+  color: inherit;
+  text-decoration: underline;
+  text-underline-offset: 0.15em;
+}
+
+@media (max-width: 767.98px) {
+  footer .footer-content {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 2rem;
+    min-height: 0;
+    padding: 2.5rem 1.5rem;
   }
-}
 
-.footer-logo img {
-  filter: brightness(0) invert(1);
+  .footer-brand {
+    gap: 2rem;
+  }
 }

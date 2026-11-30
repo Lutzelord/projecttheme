@@ -145,6 +145,29 @@ if ($anchor_index !== null && $main_content_index !== null && $main_content_inde
   array_splice($rendered_modules, $anchor_index + 1, 0, $main_content);
 }
 
-foreach ($rendered_modules as $module) {
+$module_count = count($rendered_modules);
+for ($module_index = 0; $module_index < $module_count; $module_index++) {
+  $module = $rendered_modules[$module_index];
+
+  if ($module['layout'] === 'text_1col') {
+    $group_end = $module_index;
+    while (
+      $group_end + 1 < $module_count
+      && $rendered_modules[$group_end + 1]['layout'] === 'text_1col'
+    ) {
+      $group_end++;
+    }
+
+    if ($group_end > $module_index) {
+      echo '<div class="text-1col-pair">';
+      for ($group_index = $module_index; $group_index <= $group_end; $group_index++) {
+        echo $rendered_modules[$group_index]['output'];
+      }
+      echo '</div>';
+      $module_index = $group_end;
+      continue;
+    }
+  }
+
   echo $module['output'];
 }

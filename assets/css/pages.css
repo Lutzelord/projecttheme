@@ -3,3 +3,91 @@
  *
  * Add page-specific theme styles here.
  */
+.puntigam-headline {
+  max-width: 162px;
+  margin-bottom: 2.5rem;
+  color: var(--theme-color-primary);
+  font-family: var(--theme-font-heading);
+  font-size: 2rem;
+  font-weight: 400;
+  line-height: 1.5;
+}
+
+.center-west-headline {
+  max-width: 181px;
+  margin-bottom: 2.5rem;
+  color: var(--theme-color-primary);
+  font-family: var(--theme-font-heading);
+  font-size: 2rem;
+  font-weight: 400;
+  line-height: 1.5;
+}
+
+.wienerstrasse-headline {
+  max-width: 181px;
+  margin-bottom: 2.5rem;
+  color: var(--theme-color-primary);
+  font-family: var(--theme-font-heading);
+  font-size: 2rem;
+  font-weight: 400;
+  line-height: 1.5;
+}
+
+.lendwirbel-headline {
+  max-width: 181px;
+  margin-bottom: 2.5rem;
+  color: var(--theme-color-primary);
+  font-family: var(--theme-font-heading);
+  font-size: 2rem;
+  font-weight: 400;
+  line-height: 1.5;
+}
+
+.kinderflohmarkt-headline {
+  max-width: 181px;
+  margin-bottom: 2.5rem;
+  color: var(--theme-color-primary);
+  font-family: var(--theme-font-heading);
+  font-size: 2rem;
+  font-weight: 400;
+  line-height: 1.5;
+}
+
+.mega-flea-market-headline {
+  max-width: 181px;
+  margin-bottom: 2.5rem;
+  color: var(--theme-color-primary);
+  font-family: var(--theme-font-heading);
+  font-size: 2rem;
+  font-weight: 400;
+  line-height: 1.5;
+}
+
+.market-link-buttons {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 1.5rem;
+  margin-top: 5rem;
+}
+
+.market-link-buttons .market-link-button {
+  width: min(100%, 242px);
+  min-height: 55px;
+  padding: 0 3.25rem 0 1.5rem;
+  justify-content: flex-start;
+  font-size: 1.5rem;
+  text-align: left;
+}
+
+.market-link-buttons .market-link-button > span:first-child {
+  max-width: 100%;
+  text-align: left;
+}
+
+.market-link-buttons .market-link-button .intro-cta-icon {
+  right: 0.35rem;
+  width: 2.75rem;
+  height: 2.75rem;
+  border-width: 0.15rem;
+}
