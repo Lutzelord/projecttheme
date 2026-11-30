@@ -65,7 +65,9 @@
             "max_width": 0,
             "max_height": 0,
             "max_size": 0,
-            "mime_types": ""
+            "mime_types": "",
+            "uploader": "",
+            "acfe_thumbnail": 0
         },
         {
             "key": "field_content_block",
@@ -110,7 +112,9 @@
             "max_width": 0,
             "max_height": 0,
             "max_size": 0,
-            "mime_types": ""
+            "mime_types": "",
+            "uploader": "",
+            "acfe_thumbnail": 0
         },
         {
             "key": "field_gallery",
@@ -178,7 +182,8 @@
             "new_lines": "",
             "maxlength": "",
             "placeholder": "",
-            "rows": ""
+            "rows": "",
+            "acfe_textarea_code": 0
         },
         {
             "key": "field_og_image",
@@ -203,7 +208,9 @@
             "max_width": 0,
             "max_height": 0,
             "max_size": 0,
-            "mime_types": ""
+            "mime_types": "",
+            "uploader": "",
+            "acfe_thumbnail": 0
         }
     ],
     "location": [
@@ -220,9 +227,17 @@
     "style": "default",
     "label_placement": "top",
     "instruction_placement": "label",
-    "hide_on_screen": [],
+    "hide_on_screen": "",
     "active": false,
     "description": "",
-    "show_in_rest": false,
-    "modified": 1759070128
+    "show_in_rest": 0,
+    "display_title": "",
+    "allow_ai_access": false,
+    "ai_description": "",
+    "acfe": {
+        "autosync": [
+            "json"
+        ]
+    },
+    "modified": 1796045756
 }

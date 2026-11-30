@@ -90,6 +90,61 @@ a.cta-button:focus-visible .button-arrow {
   text-align: center;
 }
 
+/*** Text einspaltig ***/
+
+.section.text_1col {
+  color: var(--theme-color-body);
+}
+
+.text-1col__content {
+  max-width: 335px;
+}
+
+.text-1col__headline {
+  margin: 0 0 2.5rem;
+  color: var(--theme-color-primary);
+  font-family: var(--theme-font-heading);
+  font-size: clamp(2rem, 3vw, 2.25rem);
+  font-weight: 400;
+  line-height: 1.1;
+}
+
+.text-1col__body {
+  color: var(--theme-color-body);
+  font-family: var(--theme-font-body);
+  font-size: 1.125rem;
+  line-height: 1.4;
+}
+
+.text-1col__body p:last-child {
+  margin-bottom: 0;
+}
+
+.text-1col__cta {
+  margin-top: 2rem;
+}
+
+.text-1col__cta .intro-cta {
+  justify-content: flex-start;
+  width: min(100%, 242px);
+  min-height: 55px;
+  padding-right: 3.75rem;
+  padding-left: 1.5rem;
+  font-size: 1.5rem;
+}
+
+.text-1col__cta .intro-cta > span:first-child {
+  max-width: 100%;
+  text-align: left;
+}
+
+.text-1col__cta .intro-cta-icon {
+  right: 0.5rem;
+  width: 2.75rem;
+  height: 2.75rem;
+  border-width: 0.15rem;
+}
+
 /*** Main Content ***/
 
 .section.main_content {

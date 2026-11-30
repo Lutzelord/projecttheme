@@ -148,11 +148,11 @@
                             "append": ""
                         },
                         {
-                            "key": "field_6b05843c18705",
-                            "label": "Flea market Puntigam",
-                            "name": "flea_market_puntigam_",
+                            "key": "field_6b0610008b101",
+                            "label": "Local market links",
+                            "name": "local_market_items",
                             "aria-label": "",
-                            "type": "acfe_button",
+                            "type": "repeater",
                             "instructions": "",
                             "required": 0,
                             "conditional_logic": 0,
@@ -161,60 +161,76 @@
                                 "class": "",
                                 "id": ""
                             },
-                            "button_value": "Submit",
-                            "button_type": "button",
-                            "button_class": "acf-button button button-secondary",
-                            "button_id": "",
-                            "button_before": "",
-                            "button_after": "",
-                            "button_ajax": 0,
-                            "allow_in_bindings": 0
-                        },
-                        {
-                            "key": "field_6b05845f18706",
-                            "label": "Flea market Shopping Center West",
-                            "name": "flea_market_shopping_center_west_",
-                            "aria-label": "",
-                            "type": "acfe_button",
-                            "instructions": "",
-                            "required": 0,
-                            "conditional_logic": 0,
-                            "wrapper": {
-                                "width": "",
-                                "class": "",
-                                "id": ""
-                            },
-                            "button_value": "Submit",
-                            "button_type": "button",
-                            "button_class": "acf-button button button-secondary",
-                            "button_id": "",
-                            "button_before": "",
-                            "button_after": "",
-                            "button_ajax": 0,
-                            "allow_in_bindings": 0
-                        },
-                        {
-                            "key": "field_6b05847118707",
-                            "label": "Flea market Interspar - Wienerstraße",
-                            "name": "flea_market_interspar_-_wienerstrase_",
-                            "aria-label": "",
-                            "type": "acfe_button",
-                            "instructions": "",
-                            "required": 0,
-                            "conditional_logic": 0,
-                            "wrapper": {
-                                "width": "",
-                                "class": "",
-                                "id": ""
-                            },
-                            "button_value": "Submit",
-                            "button_type": "button",
-                            "button_class": "acf-button button button-secondary",
-                            "button_id": "",
-                            "button_before": "",
-                            "button_after": "",
-                            "button_ajax": 0,
-                            "allow_in_bindings": 0
+                            "layout": "row",
+                            "min": 0,
+                            "max": 0,
+                            "rows_per_page": 20,
+                            "button_label": "Add Market",
+                            "collapsed": "",
+                            "acfe_repeater_stylised_button": 0,
+                            "sub_fields": [
+                                {
+                                    "key": "field_6b0610018b102",
+                                    "label": "Market name",
+                                    "name": "title",
+                                    "aria-label": "",
+                                    "type": "text",
+                                    "instructions": "",
+                                    "required": 1,
+                                    "conditional_logic": 0,
+                                    "wrapper": {
+                                        "width": "",
+                                        "class": "",
+                                        "id": ""
+                                    },
+                                    "default_value": "",
+                                    "maxlength": "",
+                                    "allow_in_bindings": 0,
+                                    "placeholder": "",
+                                    "prepend": "",
+                                    "append": "",
+                                    "parent_repeater": "field_6b0610008b101"
+                                },
+                                {
+                                    "key": "field_6b0610028b103",
+                                    "label": "Description",
+                                    "name": "description",
+                                    "aria-label": "",
+                                    "type": "text",
+                                    "instructions": "",
+                                    "required": 0,
+                                    "conditional_logic": 0,
+                                    "wrapper": {
+                                        "width": "",
+                                        "class": "",
+                                        "id": ""
+                                    },
+                                    "default_value": "",
+                                    "maxlength": "",
+                                    "allow_in_bindings": 0,
+                                    "placeholder": "",
+                                    "prepend": "",
+                                    "append": "",
+                                    "parent_repeater": "field_6b0610008b101"
+                                },
+                                {
+                                    "key": "field_6b0610038b104",
+                                    "label": "Link",
+                                    "name": "link",
+                                    "aria-label": "",
+                                    "type": "link",
+                                    "instructions": "",
+                                    "required": 0,
+                                    "conditional_logic": 0,
+                                    "wrapper": {
+                                        "width": "",
+                                        "class": "",
+                                        "id": ""
+                                    },
+                                    "return_format": "array",
+                                    "parent_repeater": "field_6b0610008b101"
+                                }
+                            ]
                         },
                         {
                             "key": "field_6b05848218708",
@@ -238,11 +254,11 @@
                             "append": ""
                         },
                         {
-                            "key": "field_6b05848e18709",
-                            "label": "Flohmarkt-Flair at Lendwirbel",
-                            "name": "flohmarkt-flair_at__lendwirbel",
+                            "key": "field_6b0610108b201",
+                            "label": "Special market links",
+                            "name": "special_market_items",
                             "aria-label": "",
-                            "type": "acfe_button",
+                            "type": "repeater",
                             "instructions": "",
                             "required": 0,
                             "conditional_logic": 0,
@@ -251,60 +267,76 @@
                                 "class": "",
                                 "id": ""
                             },
-                            "button_value": "Submit",
-                            "button_type": "button",
-                            "button_class": "acf-button button button-secondary",
-                            "button_id": "",
-                            "button_before": "",
-                            "button_after": "",
-                            "button_ajax": 0,
-                            "allow_in_bindings": 0
-                        },
-                        {
-                            "key": "field_6b0584b01870a",
-                            "label": "Kinderflohmarkt",
-                            "name": "kinderflohmarkt",
-                            "aria-label": "",
-                            "type": "acfe_button",
-                            "instructions": "",
-                            "required": 0,
-                            "conditional_logic": 0,
-                            "wrapper": {
-                                "width": "",
-                                "class": "",
-                                "id": ""
-                            },
-                            "button_value": "Submit",
-                            "button_type": "button",
-                            "button_class": "acf-button button button-secondary",
-                            "button_id": "",
-                            "button_before": "",
-                            "button_after": "",
-                            "button_ajax": 0,
-                            "allow_in_bindings": 0
-                        },
-                        {
-                            "key": "field_6b0584b51870b",
-                            "label": "Mega flea market",
-                            "name": "mega_flea_market",
-                            "aria-label": "",
-                            "type": "acfe_button",
-                            "instructions": "",
-                            "required": 0,
-                            "conditional_logic": 0,
-                            "wrapper": {
-                                "width": "",
-                                "class": "",
-                                "id": ""
-                            },
-                            "button_value": "Submit",
-                            "button_type": "button",
-                            "button_class": "acf-button button button-secondary",
-                            "button_id": "",
-                            "button_before": "",
-                            "button_after": "",
-                            "button_ajax": 0,
-                            "allow_in_bindings": 0
+                            "layout": "row",
+                            "min": 0,
+                            "max": 0,
+                            "rows_per_page": 20,
+                            "button_label": "Add Market",
+                            "collapsed": "",
+                            "acfe_repeater_stylised_button": 0,
+                            "sub_fields": [
+                                {
+                                    "key": "field_6b0610118b202",
+                                    "label": "Market name",
+                                    "name": "title",
+                                    "aria-label": "",
+                                    "type": "text",
+                                    "instructions": "",
+                                    "required": 1,
+                                    "conditional_logic": 0,
+                                    "wrapper": {
+                                        "width": "",
+                                        "class": "",
+                                        "id": ""
+                                    },
+                                    "default_value": "",
+                                    "maxlength": "",
+                                    "allow_in_bindings": 0,
+                                    "placeholder": "",
+                                    "prepend": "",
+                                    "append": "",
+                                    "parent_repeater": "field_6b0610108b201"
+                                },
+                                {
+                                    "key": "field_6b0610128b203",
+                                    "label": "Description",
+                                    "name": "description",
+                                    "aria-label": "",
+                                    "type": "text",
+                                    "instructions": "",
+                                    "required": 0,
+                                    "conditional_logic": 0,
+                                    "wrapper": {
+                                        "width": "",
+                                        "class": "",
+                                        "id": ""
+                                    },
+                                    "default_value": "",
+                                    "maxlength": "",
+                                    "allow_in_bindings": 0,
+                                    "placeholder": "",
+                                    "prepend": "",
+                                    "append": "",
+                                    "parent_repeater": "field_6b0610108b201"
+                                },
+                                {
+                                    "key": "field_6b0610138b204",
+                                    "label": "Link",
+                                    "name": "link",
+                                    "aria-label": "",
+                                    "type": "link",
+                                    "instructions": "",
+                                    "required": 0,
+                                    "conditional_logic": 0,
+                                    "wrapper": {
+                                        "width": "",
+                                        "class": "",
+                                        "id": ""
+                                    },
+                                    "return_format": "array",
+                                    "parent_repeater": "field_6b0610108b201"
+                                }
+                            ]
                         }
                     ],
                     "min": "",
@@ -329,7 +361,7 @@
                             "label": "CTA",
                             "name": "cta",
                             "aria-label": "",
-                            "type": "acfe_button",
+                            "type": "link",
                             "instructions": "",
                             "required": 0,
                             "conditional_logic": 0,
@@ -338,14 +370,7 @@
                                 "class": "",
                                 "id": ""
                             },
-                            "button_value": "Navigation",
-                            "button_type": "button",
-                            "button_class": "acf-button button button-secondary",
-                            "button_id": "",
-                            "button_before": "",
-                            "button_after": "",
-                            "button_ajax": 0,
-                            "allow_in_bindings": 0
+                            "return_format": "array"
                         },
                         {
                             "key": "field_intro_text",
@@ -1747,5 +1772,5 @@
             "json"
         ]
     },
-    "modified": 1795613447
+    "modified": 1795697018
 }
