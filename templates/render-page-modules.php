@@ -29,6 +29,10 @@ while (have_rows('page_modules')) : the_row();
     $opts['padding_y'] = '0';
   }
 
+  if ($layout === 'text_2col' && (is_page('contact') || is_page('Contact') || is_single('contact') || is_single('Contact'))) {
+    $opts['padding_y'] = 'pt-0 pb-0';
+  }
+
   // Öffne Section-Hülle nur, wenn Helper existieren – sonst simple Wrapper
   if (function_exists('section_open')) {
     section_open($opts);
