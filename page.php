@@ -2,7 +2,7 @@
 /** Template: Default Page */
 get_header(); ?>
 
-<main id="main" class="site-main">
+<main id="main" class="site-main<?php if (is_page('flea-markets') || is_page('Flea Markets')): ?> flea-markets-page<?php endif; ?>">
   <?php
   if (have_posts()) : while (have_posts()) : the_post();
 

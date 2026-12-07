@@ -185,6 +185,11 @@ a.cta-button:focus-visible .button-arrow {
   color: var(--theme-color-accent);
 }
 
+.flea-markets-page .section.main_content,
+.flea-markets-page .section.main_content::after {
+  background-color: var(--theme-color-accessibility);
+}
+
 .section.main_content::after {
   position: absolute;
   z-index: 1;

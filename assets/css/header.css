@@ -2,7 +2,7 @@
  * Header
  */
 header {
-  background-color: #365C97;
+  background-color: var(--theme-color-accessibility);
   display: flex;
   justify-content: space-between;
   align-items: center;

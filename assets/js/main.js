@@ -15,3 +15,4 @@ class General {
 document.addEventListener('DOMContentLoaded', () => {
 	new General();
 });
+
