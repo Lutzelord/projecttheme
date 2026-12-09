@@ -65,14 +65,7 @@ font-size: 18px;
 line-height: var(--theme-line-height-body);
 }
 
-/* Fließtext Fett */
-h1 {
-color: var(--theme-color-body);
-font-family: var(--theme-font-body);
-font-weight: 600;
-font-size: 18px;
-line-height: var(--theme-line-height-body); 
-}
+
 
 /* Text Button Markt - durchsichtiger */
 h2 {

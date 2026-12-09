@@ -68,7 +68,7 @@
   flex-direction: column;
   align-items: flex-start;
   gap: 1.5rem;
-  margin-top: 5rem;
+  margin-top: 6rem;
 }
 
 .market-link-buttons .market-link-button {
@@ -116,8 +116,9 @@
 
 .contact-page__details {
   width: 100vw;
-  padding: 8rem 1rem 4rem;
+  padding: 3rem 1rem 4rem;
   margin-left: calc(50% - 50vw);
+  margin-top: 3rem;
   background-color: var(--theme-color-accessibility);
   color: var(--theme-color-accent);
 }
@@ -161,13 +162,14 @@
 
 .contact-page__links {
   align-items: flex-start;
-  margin-top: 3rem;
+  margin-top: 4rem;
   margin-left: -3rem;
 }
 
 @media (max-width: 767.98px) {
   .contact-page__details {
-    padding-top: 6rem;
+    padding-top: 2rem;
+    margin-top: 2rem;
   }
 
   .contact-page__links {

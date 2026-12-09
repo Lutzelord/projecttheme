@@ -41,7 +41,7 @@ if ($show_market_links) {
 <div class="row align-items-center g-5">
   <div class="col-md-6">
     <?php if ($headline): ?>
-      <h2<?php if ($is_puntigam_page): ?> class="puntigam-headline"<?php elseif ($is_center_west_page): ?> class="center-west-headline"<?php elseif ($is_wienerstrasse_page): ?> class="wienerstrasse-headline"<?php elseif ($is_lendwirbel_page): ?> class="lendwirbel-headline"<?php elseif ($is_kinderflohmarkt_page): ?> class="kinderflohmarkt-headline"<?php elseif ($is_mega_flea_market_page): ?> class="mega-flea-market-headline"<?php endif; ?>><?php echo esc_html($headline); ?></h2>
+      <h1<?php if ($is_puntigam_page): ?> class="puntigam-headline"<?php elseif ($is_center_west_page): ?> class="center-west-headline"<?php elseif ($is_wienerstrasse_page): ?> class="wienerstrasse-headline"<?php elseif ($is_lendwirbel_page): ?> class="lendwirbel-headline"<?php elseif ($is_kinderflohmarkt_page): ?> class="kinderflohmarkt-headline"<?php elseif ($is_mega_flea_market_page): ?> class="mega-flea-market-headline"<?php endif; ?>><?php echo esc_html($headline); ?></h1>
     <?php endif; ?>
     <?php if ($text): ?><div class="rte"><?php echo wp_kses_post($text); ?></div><?php endif; ?>
     <?php if ($quick_links): ?>

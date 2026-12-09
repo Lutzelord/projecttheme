@@ -25,7 +25,7 @@ if (!$embedded):
     target="<?php echo esc_attr($target); ?>"
     rel="<?php echo esc_attr($rel); ?>"
   <?php endif; ?>>
-    <span><?php echo esc_html($title); ?></span>
+    <h1><?php echo esc_html($title); ?></h1>
     <span class="intro-cta-icon" aria-hidden="true">
       <?php get_template_part('template-parts/components/icon-arrow-up-right'); ?>
     </span>
