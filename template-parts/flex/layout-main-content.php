@@ -50,7 +50,7 @@ $render_market_links = static function ($items) {
 <div class="main-content__inner">
   <?php if ($local_heading || !empty($local_markets)): ?>
     <div class="main-content__group">
-      <h2 class="main-content__heading"><?php echo esc_html($local_heading); ?></h2>
+      <h1 class="main-content__heading"><?php echo esc_html($local_heading); ?></h1>
       <div class="main-content__links">
         <?php if ($first_local_market): ?>
           <?php
@@ -69,7 +69,7 @@ $render_market_links = static function ($items) {
 
   <?php if ($special_heading || !empty($special_markets)): ?>
     <div class="main-content__group">
-      <h2 class="main-content__heading"><?php echo esc_html($special_heading); ?></h2>
+      <h1 class="main-content__heading"><?php echo esc_html($special_heading); ?></h1>
       <div class="main-content__links">
         <?php $render_market_links($special_markets); ?>
       </div>
